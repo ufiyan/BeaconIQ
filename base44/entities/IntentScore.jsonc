@@ -70,7 +70,7 @@
     }
   },
   "required": [
-    "workspace_id","lead_id",
+    "lead_id",
     "intent_score"
   ],
   "rls": {

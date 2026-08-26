@@ -34,7 +34,7 @@
     }
   },
   "required": [
-    "workspace_id","function_name",
+    "function_name",
     "error_message",
     "timestamp"
   ],

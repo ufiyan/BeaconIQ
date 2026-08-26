@@ -76,7 +76,7 @@
     }
   },
   "required": [
-    "workspace_id","lead_id",
+    "lead_id",
     "reminder_type"
   ],
   "rls": {

@@ -98,7 +98,7 @@
     }
   },
   "required": [
-    "workspace_id","business_name",
+    "business_name",
     "description",
     "industry",
     "target_audience",

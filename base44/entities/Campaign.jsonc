@@ -77,7 +77,7 @@
     }
   },
   "required": [
-    "workspace_id","name"
+    "name"
   ],
   "rls": {
     "create": true,

@@ -103,19 +103,19 @@
     }
   },
   "required": [
-    "workspace_id","sender_email",
+    "sender_email",
     "result"
   ],
   "rls": {
     "create": true,
     "read": {
-      "created_by": "{{user.email}}"
+      "data.workspace_id": "{{user.data.current_workspace_id}}"
     },
     "update": {
-      "created_by": "{{user.email}}"
+      "data.workspace_id": "{{user.data.current_workspace_id}}"
     },
     "delete": {
-      "created_by": "{{user.email}}"
+      "data.workspace_id": "{{user.data.current_workspace_id}}"
     }
   }
 }

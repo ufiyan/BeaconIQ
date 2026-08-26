@@ -84,9 +84,7 @@
       "title": "Demo Batch"
     }
   },
-  "required": [
-    "workspace_id"
-  ],
+  "required": [],
   "rls": {
     "create": true,
     "read": {
